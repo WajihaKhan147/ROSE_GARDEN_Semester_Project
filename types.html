@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Types of Roses - Rose Garden</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #fff0f3;
+    color: #174D28;
+}
+
+header {
+    background: #f7c9d4;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px solid #b52b45;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 5px;
+}
+
+header p {
+    color: #7b1730;
+    font-style: italic;
+}
+
+nav {
+    background: #f7c9d4;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #7b1730;
+    background: #ffe8ee;
+    padding: 12px 15px;
+    margin: 5px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #174D28;
+    color: white;
+}
+
+.intro {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.intro h2 {
+    font-size: 38px;
+    color: #b52b45;
+}
+
+.intro p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.rose-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    padding: 20px 30px 45px;
+}
+
+.rose-card {
+    width: 310px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 5px 15px #d9aab5;
+    transition: transform 0.3s;
+}
+
+.rose-card:hover {
+    transform: translateY(-6px);
+}
+
+.rose-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+}
+
+.rose-card h3 {
+    color: #b52b45;
+    font-size: 25px;
+    margin: 18px 10px 8px;
+}
+
+.rose-card p {
+    padding: 0 18px 22px;
+    line-height: 1.6;
+}
+
+.message {
+    background: white;
+    max-width: 850px;
+    margin: 0 auto 40px;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 15px #d9aab5;
+}
+
+.message h2 {
+    color: #b52b45;
+}
+
+footer {
+    background: #174D28;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌹 Rose Garden</h1>
+    <p>Blooming Beauty, Forever</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Roses</a>
+    <a href="gallery.html">Rose Gallery</a>
+    <a href="care.html">Rose Care</a>
+    <a href="types.html">Types of Roses</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<section class="intro">
+    <h2>Discover Different Types of Roses</h2>
+    <p>Explore the beauty, colors and special meanings of roses.</p>
+</section>
+
+<section class="rose-container">
+
+    <div class="rose-card">
+        <img src=images/types-red-roses.jpg
+             alt="Red Rose Bouquet">
+        <h3>Red Rose Bouquet</h3>
+        <p>Red roses symbolize love, passion and romance. They are perfect for expressing deep feelings.</p>
+    </div>
+
+    <div class="rose-card">
+        <img src=images/types-pink-roses.jpg             alt="Pink Rose Bouquet">
+        <h3>Pink Rose Bouquet</h3>
+        <p>Pink roses represent admiration, gratitude and happiness. Their soft color looks elegant.</p>
+    </div>
+
+    <div class="rose-card">
+        <img src=images/types-white-roses.jpg
+             alt="White Rose Bouquet">
+        <h3>White Rose Bouquet</h3>
+        <p>White roses symbolize purity, peace and new beginnings. They create a graceful look.</p>
+    </div>
+
+</section>
+
+<section class="message">
+    <h2>Every Rose Has Its Own Beauty</h2>
+    <p>Every rose has a special color and meaning. Together, roses make our world more colorful and beautiful.</p>
+</section>
+
+<footer>
+    <p>© 2026 Rose Garden | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
